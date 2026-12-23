@@ -1,0 +1,4 @@
+node_modules/
+web-ext-artifacts/
+.env
+.claude/settings.local.json

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Peak</title><link rel="stylesheet" href="style.css"></head>
+<body class="page"><h1>Peak</h1><p class="dim" data-i18n="intro"></p>
+<section>
+<h2><label for="lang" data-i18n="language"></label></h2>
+<div class="field"><select id="lang"></select></div>
+<h2 data-i18n="notifications"></h2>
+<div class="checks">
+<label><input type="checkbox" data-event="soon"> <span data-i18n="evSoon"></span></label>
+<label><input type="checkbox" data-event="started"> <span data-i18n="evStarted"></span></label>
+<label><input type="checkbox" data-event="ended"> <span data-i18n="evEnded"></span></label>
+</div>
+<p><button type="button" id="test" data-i18n="test"></button></p>
+<p class="dim" id="test-result" role="status"></p>
+</section>
+<h2 data-i18n="platforms"></h2>
+<ul id="list"></ul>
+<h2 data-i18n="add"></h2>
+<form id="form">
+<label class="field"><span data-i18n="name"></span> <input type="text" name="name" required maxlength="60"></label>
+<label class="field"><span data-i18n="models"></span> <input type="text" name="models" maxlength="120"></label>
+<label class="field"><span data-i18n="tz"></span> <select name="tz"></select></label>
+<fieldset><legend data-i18n="days"></legend><div class="checks" id="days"></div></fieldset>
+<fieldset><legend data-i18n="hours"></legend><div class="checks">
+<label><span data-i18n="from"></span> <input type="time" name="from1" required></label><label><span data-i18n="to"></span> <input type="time" name="to1" required></label></div>
+<div class="checks"><label><span data-i18n="second"></span> <input type="time" name="from2"></label><label><span data-i18n="to"></span> <input type="time" name="to2"></label></div></fieldset>
+<label><input type="checkbox" name="holidays"> <span data-i18n="holidays"></span></label>
+<p class="peak" id="error" role="alert"></p>
+<div><button data-i18n="addButton"></button></div>
+</form><script type="module" src="options.js"></script></body></html>
