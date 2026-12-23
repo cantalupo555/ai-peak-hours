@@ -24,7 +24,7 @@ async function update(change) {
 function translatePage(settings) {
   tr = translator(settings.lang, browser.i18n.getUILanguage());
   document.documentElement.lang = tr.lang;
-  document.title = `Peak: ${tr.t("settings")}`;
+  document.title = `AI Peak Hours: ${tr.t("settings")}`;
   for (const node of document.querySelectorAll("[data-i18n]")) node.textContent = tr.t(node.dataset.i18n);
   $("lang").options[0].textContent = tr.t("auto");
   $("lang").value = settings.lang;

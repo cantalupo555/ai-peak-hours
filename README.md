@@ -1,4 +1,4 @@
-# Peak
+# AI Peak Hours
 
 Firefox extension that shows and tells you when your AI subscriptions are in peak hours, in your own time zone.
 
