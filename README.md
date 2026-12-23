@@ -4,7 +4,7 @@ Firefox extension that shows and tells you when your AI subscriptions are in pea
 
 - The toolbar icon is red when any platform you follow is in peak hours, and green when none is.
 - The popup shows each platform's state and the time left until it changes.
-- Desktop notifications arrive 10 minutes before a peak, when it starts and when it ends. Each one can be turned off.
+- Desktop notifications arrive 15 minutes before a peak, when it starts and when it ends. Each one can be turned off.
 - You can add other platforms with their own hours, days and time zone.
 - Available in English, Portuguese, Italian and Spanish.
 

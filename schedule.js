@@ -70,7 +70,7 @@ export function formatLeft(ms, dayUnit = "d") {
   return `${m} min`;
 }
 
-const WARN = 10 * MIN;
+const WARN = 15 * MIN;
 
 // Compares with the previous state and says which notice is due: "soon", "started", "ended" or null.
 export function step(prev, st, now) {

@@ -50,7 +50,7 @@ test("minute by minute over a day: warning, start and end once per window", () =
     if (event) seen.push(`${event} ${iso(t).slice(11)}`);
     prev = state;
   }
-  assert.deepEqual(seen, ["soon 00:50", "started 01:00", "ended 04:00", "soon 05:50", "started 06:00", "ended 10:00"]);
+  assert.deepEqual(seen, ["soon 00:45", "started 01:00", "ended 04:00", "soon 05:45", "started 06:00", "ended 10:00"]);
 });
 test("waking up inside a peak says it started", () => {
   const t = at("2026-12-24T07:00Z");
